@@ -6,7 +6,7 @@ _"Your meal prep journey starts here"_
 |Ethan Opgenorth|eopgenor|
 |Gurkirat Singh|gsingh8|
 |Hoang Phu Thinh Nguyen|hpn|
-|Matt Gaidukev|gaidukev|
+|Matt Gaidukevich|gaidukev|
 |Raphael Gutierrez|raphaelm|
 |Tarush Shankar|tarush|
 ## Project
