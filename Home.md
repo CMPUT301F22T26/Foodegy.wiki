@@ -1,4 +1,5 @@
-Welcome to the Foodegy wiki!
+Welcome to the Foodegy wiki!  
+_"Your meal prep journey starts here"_
 ## Members
 | Name | CCID |
 |---|---|
