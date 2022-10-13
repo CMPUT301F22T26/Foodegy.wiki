@@ -1,5 +1,12 @@
 Welcome to the Foodegy wiki!
-
+## Members
+| Name | CCID |
+|---|---|
+|Ethan Opgenorth|eopgenor|
+|Gurkirat Singh|gsingh8|
+|Matt Gaidukev|gaidukev|
+|Raphael Gutierrez|raphaelm|
+|Tarush Shankar|tarush|
 ## Project
 - [Backlog](https://github.com/CMPUT301F22T26/Foodegy/wiki/Backlog)
 - [Storyboard](https://github.com/CMPUT301F22T26/Foodegy/wiki/Storyboard)
