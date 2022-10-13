@@ -4,6 +4,7 @@ Welcome to the Foodegy wiki!
 |---|---|
 |Ethan Opgenorth|eopgenor|
 |Gurkirat Singh|gsingh8|
+|Hoang Phu Thinh Nguyen|hpn|
 |Matt Gaidukev|gaidukev|
 |Raphael Gutierrez|raphaelm|
 |Tarush Shankar|tarush|
