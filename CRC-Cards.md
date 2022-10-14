@@ -8,6 +8,8 @@
 
 ## Entity Classes
 ![CRCEntities-1](https://user-images.githubusercontent.com/93965834/195741827-68f3dda7-4f1e-43a6-807e-0a7c7dd45738.png)
+![image](https://user-images.githubusercontent.com/74478889/195752757-4be629bd-6f82-45d8-becb-f8ee8d848900.png)
+
 
 
 
