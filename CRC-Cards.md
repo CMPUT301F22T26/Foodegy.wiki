@@ -1,6 +1,8 @@
 ## All Activity screen(pages)
 ![image](https://user-images.githubusercontent.com/74543739/195732758-a55808d2-5387-490d-b794-9329a7332a64.png)
 ![image](https://user-images.githubusercontent.com/74543739/195740742-fd87509b-1221-45ce-8ba8-dbfbe19a71d1.png)
+![image](https://user-images.githubusercontent.com/74478889/195752533-a60d887d-e8cb-4268-890e-bea0f44153ed.png)
+
 
 ## Entity Classes
 ![CRCEntities-1](https://user-images.githubusercontent.com/93965834/195741827-68f3dda7-4f1e-43a6-807e-0a7c7dd45738.png)
