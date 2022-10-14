@@ -14,3 +14,6 @@
 
 <h2>Add Recipe Activity</h2>
 <img src="https://user-images.githubusercontent.com/102096828/195707071-70117f36-a5cb-4596-b4fd-90ef6f6a0781.png" alt="Add Recipe Page" width="300"/>
+
+<h1>Wireframing</h1>
+<img src="https://user-images.githubusercontent.com/90803020/195744786-a4e4928a-aeb6-43f4-88a0-c290dec34868.png" alt="Wireframing"/>
