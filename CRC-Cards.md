@@ -10,6 +10,9 @@
 
 ## Fragments
 ![image](https://user-images.githubusercontent.com/74478889/195741227-878a1769-653d-4c15-9cec-2dc63c7e9ac6.png)
+![image](https://user-images.githubusercontent.com/74478889/195751970-9dde2534-c65c-4e2f-b7e7-b28b43159076.png)
+![image](https://user-images.githubusercontent.com/74478889/195751998-d7c2d5fd-d09d-46fc-b922-db9d1d147d86.png)
+
 
 # Contributors
 ![image](https://user-images.githubusercontent.com/74478889/195742756-869e5602-f587-494a-b7db-bb8b99bffb84.png)
