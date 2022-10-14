@@ -1,4 +1,4 @@
-
+## All Activity screen(pages)
 ![image](https://user-images.githubusercontent.com/74543739/195732758-a55808d2-5387-490d-b794-9329a7332a64.png)
 ![image](https://user-images.githubusercontent.com/74543739/195740742-fd87509b-1221-45ce-8ba8-dbfbe19a71d1.png)
 
