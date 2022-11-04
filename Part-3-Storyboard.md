@@ -25,6 +25,9 @@
 ![Frame 1 (1)](https://user-images.githubusercontent.com/93965834/200050138-37102a49-d5b9-487a-b509-54a21197e2ae.png)
 ## Recipe editing/deleting
 ![Frame 1](https://user-images.githubusercontent.com/93965834/200054430-10dd3242-2c85-4213-8182-87d169b888e7.png)
+## Adding recipe and ingredients
+![Frame 1](https://user-images.githubusercontent.com/93965834/200060722-b3d28cfe-fc86-4ebc-a87b-d93a0481f7a5.png)
+
 
 
 
