@@ -1,4 +1,4 @@
-[Wireframing](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#wireframing)
+* [Wireframing](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#wireframing)
 # Mockups for each activity
 * [Main Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#main-activity)
 * [Ingredients Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredients-actvity)
