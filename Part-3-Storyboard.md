@@ -14,5 +14,7 @@
 ![image](https://user-images.githubusercontent.com/93965834/200018140-9fcfdabd-19c5-4b53-a221-acdaad77db71.png)![image](https://user-images.githubusercontent.com/93965834/200018279-316f4fc7-460b-458e-9025-8f5f1c0fab7a.png)![image](https://user-images.githubusercontent.com/93965834/200019409-3661bb6e-3cba-4aaa-b831-eff6e0289f15.png)
 # Wireframing
 ## Main page
+# Notes
+* Images are large, zoom in to see more details <3
 ![mainpage](https://user-images.githubusercontent.com/93965834/200030447-ab73d98d-1f7c-463d-b6c7-11c6cd96f532.png)
 ## Ingredients
