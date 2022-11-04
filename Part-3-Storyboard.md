@@ -17,6 +17,11 @@
 * Images are large, zoom in to see more details <3
 ## Main page
 ![mainpage](https://user-images.githubusercontent.com/93965834/200030447-ab73d98d-1f7c-463d-b6c7-11c6cd96f532.png)
-## Ingredients edit & view details
+## Ingredient editing & viewing details
 ![IngredientsView](https://user-images.githubusercontent.com/93965834/200036984-ca9e8d80-a78d-4ec4-95d9-fcf525bcdcd3.png)
+## Ingredient adding
+![AddingIngredient](https://user-images.githubusercontent.com/93965834/200039181-e42d3109-e17d-43bf-b0b9-69ab09791cca.png)
+## Meal Plan
+![Frame 1 (1)](https://user-images.githubusercontent.com/93965834/200050138-37102a49-d5b9-487a-b509-54a21197e2ae.png)
+
 
