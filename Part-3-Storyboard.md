@@ -27,6 +27,9 @@
 ![Frame 1](https://user-images.githubusercontent.com/93965834/200054430-10dd3242-2c85-4213-8182-87d169b888e7.png)
 ## Adding recipe and ingredients
 ![Frame 1](https://user-images.githubusercontent.com/93965834/200060722-b3d28cfe-fc86-4ebc-a87b-d93a0481f7a5.png)
+## Shopping Cart
+![Frame 1 (2)](https://user-images.githubusercontent.com/93965834/200064814-18cc42dc-d71a-43bf-a23e-8833490d92c7.png)
+
 
 
 
