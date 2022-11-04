@@ -17,4 +17,6 @@
 * Images are large, zoom in to see more details <3
 ## Main page
 ![mainpage](https://user-images.githubusercontent.com/93965834/200030447-ab73d98d-1f7c-463d-b6c7-11c6cd96f532.png)
-## Ingredients
+## Ingredients edit & view details
+![IngredientsView](https://user-images.githubusercontent.com/93965834/200036984-ca9e8d80-a78d-4ec4-95d9-fcf525bcdcd3.png)
+
