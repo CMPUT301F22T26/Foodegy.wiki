@@ -15,7 +15,7 @@
 ![image](https://user-images.githubusercontent.com/93965834/200018140-9fcfdabd-19c5-4b53-a221-acdaad77db71.png)![image](https://user-images.githubusercontent.com/93965834/200018279-316f4fc7-460b-458e-9025-8f5f1c0fab7a.png)![image](https://user-images.githubusercontent.com/93965834/200019409-3661bb6e-3cba-4aaa-b831-eff6e0289f15.png)
 # Wireframing
 * Jump to:
-  * [Top](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#mockups-for-each-activity)
+  * [Top](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard)
   * [Main Page](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#main_page)
   * [Ingredient editing & viewing details](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredient-editing--viewing-details)
   * [Ingredient adding](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredient-adding)
