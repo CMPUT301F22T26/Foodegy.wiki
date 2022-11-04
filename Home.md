@@ -18,7 +18,7 @@ _"Your meal prep journey starts here"_
   - Backlog
   - [Storyboard](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard)
   - [UML](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-UML)
-## Sprint Planning and Reviews
+## Sprint Planning and Reviews weekly
 * Week: Sept11-Sept17
   * The whole team first initiated.
 * Week: Sept18-Sept24:
