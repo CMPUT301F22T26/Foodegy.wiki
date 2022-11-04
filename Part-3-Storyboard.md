@@ -32,12 +32,13 @@
 ## Shopping Cart
 ![Frame 1 (2)](https://user-images.githubusercontent.com/93965834/200064814-18cc42dc-d71a-43bf-a23e-8833490d92c7.png)
 
-![image](https://user-images.githubusercontent.com/93965834/200065786-5271c516-baa2-4870-8acb-f74ccf5d5617.png)
 
 
 
 
 
+
+![foodegy drawio (1)](https://user-images.githubusercontent.com/93965834/200065850-bbbee6d6-d605-4c9c-af74-7b8d8f297d15.png)
 
 
 
