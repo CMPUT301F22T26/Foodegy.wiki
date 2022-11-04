@@ -1,11 +1,11 @@
 # Mockups for each activity
-## Main Activity
+##Main Activity
 ![image](https://user-images.githubusercontent.com/93965834/200016647-a942f738-cf29-4195-9a4a-c5771c4bd351.png)
-## Ingredients Activity
+##Ingredients Activity
 ![image](https://user-images.githubusercontent.com/93965834/200017268-99644bd2-daa0-4588-b6cc-3a8fadc4589f.png)
-## Meal Plan Activity
+##Meal Plan Activity
 ![image](https://user-images.githubusercontent.com/93965834/200017790-430e2cfe-a3ab-455c-9277-ed4f266ea695.png)
-## Recipe, AddRecipe, and ViewRecipe Activities
+##Recipe, AddRecipe, and ViewRecipe Activities
 ![image](https://user-images.githubusercontent.com/93965834/200018140-9fcfdabd-19c5-4b53-a221-acdaad77db71.png)
 ![image](https://user-images.githubusercontent.com/93965834/200018279-316f4fc7-460b-458e-9025-8f5f1c0fab7a.png)
 ![image](https://user-images.githubusercontent.com/93965834/200019409-3661bb6e-3cba-4aaa-b831-eff6e0289f15.png)
