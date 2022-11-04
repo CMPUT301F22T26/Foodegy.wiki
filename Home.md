@@ -19,3 +19,11 @@ _"Your meal prep journey starts here"_
   - Storyboard
   - UML
 ## Sprint Planning and Reviews
+-Week: Sept11-Sept17:
+  - The whole team first initiated
+-Week: Sept18-Sept24:
+-Week: Sept25-Oct1:
+-Week: Octt2-Oct8:
+-Week: Oct9-Oct15:
+-Week: Oct16-Oct22:
+-Week: Oct30-Nov5:
