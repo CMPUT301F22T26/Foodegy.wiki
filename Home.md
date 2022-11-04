@@ -16,7 +16,7 @@ _"Your meal prep journey starts here"_
   - [CRC Cards](https://github.com/CMPUT301F22T26/Foodegy/wiki/CRC-Cards)
 - Part 3
   - Backlog
-  - Storyboard
+  - [Storyboard](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard)
   - UML
 ## Sprint Planning and Reviews
 * Week: Sept11-Sept17
