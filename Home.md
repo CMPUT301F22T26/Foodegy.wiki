@@ -52,6 +52,7 @@ _"Your meal prep journey starts here"_
   * Meeting(Wed Sept 19th, 2022): Team starts to discuss the implementation of the app
 * Week: Oct23-Oct29:
   * Meeting(Sun Oct 23th, 2022): Team gets checked and discusses the implementation of the app
+    * TA feedback: need more user-friendly interface (nav bar, expendable calendar)
   * Meeting(Wed Oct 26th, 2022): Team gets checked and discusses the implementation of the app and plans on the next meeting on Saturday
     * Ethan:  hook up firebase to AddRecipe, ViewRecipe, MealPlan
     * Gurkirat:  implement the shopping cart
@@ -62,6 +63,7 @@ _"Your meal prep journey starts here"_
   * Meeting(Sat Oct 29th, 2022): Team gets checked together and finishes up the last assigned tasks for the app and plans on the next meeting 
 * Week: Oct30-Nov5:
   * Meeting(Wed Nov 2nd, 2022): Team gets checked and discusses the implementation of the app and submission for Project Part 3 and plans on the next meeting on Thursday
+    * TA feedback: comment on Project Part 2 
   * Meeting(Thu Nov 3rd, 2022): Team gets checked and discusses the implementation of the app and submission for Project Part 3 and plans on the submission
     * Ethan:  test cases for Ingredient, code base & documentation
     * Gurkirat:  test cases for ShoppingList, Recipes
