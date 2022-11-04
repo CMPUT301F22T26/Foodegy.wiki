@@ -1,1 +1,1 @@
-test
+# Mockups for each activity
