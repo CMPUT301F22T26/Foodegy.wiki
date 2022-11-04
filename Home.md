@@ -18,3 +18,4 @@ _"Your meal prep journey starts here"_
   - Backlog
   - Storyboard
   - UML
+## Sprint Planning and Reviews
