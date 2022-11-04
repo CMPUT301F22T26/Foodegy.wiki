@@ -15,7 +15,9 @@
 # Wireframing
 * Jump to:
   * [Main Page](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#main_page)
-  * [Ingredient editing & viewing details]()
+  * [Ingredient editing & viewing details](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredient-editing--viewing-details)
+  * [Ingredient adding](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredient-adding)
+  * [Meal Plan](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#meal-plan)
 ## Notes
 * Images are large, zoom in to see more details <3
 ## Main page
