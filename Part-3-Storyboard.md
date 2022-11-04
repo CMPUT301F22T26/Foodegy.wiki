@@ -1,10 +1,13 @@
 # Mockups for each activity
-[test](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#main-activity)
+* [Main Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#main-activity)
+* [Ingredients Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredients-actvity)
+* [MealPlan Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#mealplan-activity)
+* [Recipe Activities](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#recipe-addrecipe-and-viewrecipe-activities)
 ## Main Activity
 ![image](https://user-images.githubusercontent.com/93965834/200016647-a942f738-cf29-4195-9a4a-c5771c4bd351.png)
 ## Ingredients Activity
 ![image](https://user-images.githubusercontent.com/93965834/200017268-99644bd2-daa0-4588-b6cc-3a8fadc4589f.png)
-## Meal Plan Activity
+## MealPlan Activity
 ![image](https://user-images.githubusercontent.com/93965834/200017790-430e2cfe-a3ab-455c-9277-ed4f266ea695.png)
 ## Recipe, AddRecipe, and ViewRecipe Activities
 ![image](https://user-images.githubusercontent.com/93965834/200018140-9fcfdabd-19c5-4b53-a221-acdaad77db71.png)
