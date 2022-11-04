@@ -21,8 +21,6 @@ _"Your meal prep journey starts here"_
 ## Sprint Planning and Reviews
 * Week: Sept11-Sept17
   * The whole team first initiated.
-    * kjhiougiug
-    * hiuhpiogpuig
 * Week: Sept18-Sept24:
   * The whole team initializes the GitHub Repo after the lab section.
 * Week: Sept25-Oct1:
