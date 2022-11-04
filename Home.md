@@ -64,7 +64,10 @@ _"Your meal prep journey starts here"_
   * Meeting(Sat Oct 29th, 2022): Team gets checked together and finishes up the last assigned tasks for the app and plans on the next meeting 
 * Week: Oct30-Nov5:
   * Meeting(Wed Nov 2nd, 2022): Team gets checked and discusses the implementation of the app and submission for Project Part 3 and plans on the next meeting on Thursday
-    * lj;lihoghop
-
-
-
+  * Meeting(Thu Nov 3rd, 2022): Team gets checked and discusses the implementation of the app and submission for Project Part 3 and plans on the submission
+    * Ethan:  test cases for Ingredient, code base & documentation
+    * Gurkirat:  test cases for ShoppingList, Recipes
+    * Hoang: record weekly summaries for scrum meetings and sprint planning
+    * Matt: nav bars, recycle view, test cases for MealPlan, link ShoppingList with firebase
+    * Raphael: UI mockup
+    * Tarush: code base & documentation
