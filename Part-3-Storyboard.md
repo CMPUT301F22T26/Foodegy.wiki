@@ -16,9 +16,9 @@
 <img src=https://user-images.githubusercontent.com/93965834/200017790-430e2cfe-a3ab-455c-9277-ed4f266ea695.png width="400">
 
 ## Recipe, AddRecipe, and ViewRecipe Activities
-<img src=https://user-images.githubusercontent.com/93965834/200018140-9fcfdabd-19c5-4b53-a221-acdaad77db71.png width="400">
-<img src=https://user-images.githubusercontent.com/93965834/200018279-316f4fc7-460b-458e-9025-8f5f1c0fab7a.png width="400">
-<img src=https://user-images.githubusercontent.com/93965834/200019409-3661bb6e-3cba-4aaa-b831-eff6e0289f15.png width="400">
+<img src=https://user-images.githubusercontent.com/93965834/200018140-9fcfdabd-19c5-4b53-a221-acdaad77db71.png width="300">
+<img src=https://user-images.githubusercontent.com/93965834/200018279-316f4fc7-460b-458e-9025-8f5f1c0fab7a.png width="300">
+<img src=https://user-images.githubusercontent.com/93965834/200019409-3661bb6e-3cba-4aaa-b831-eff6e0289f15.png width="300">
 
 ## Shopping Cart
 <img src=https://user-images.githubusercontent.com/93965834/200073158-57e6ad09-d415-431d-9a86-9668c48595db.png width="400">
