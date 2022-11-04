@@ -54,6 +54,7 @@ _"Your meal prep journey starts here"_
   * Meeting(Sun Oct 23th, 2022): Team gets checked and discusses the implementation of the app
     * TA feedback: need more user-friendly interface (nav bar, expendable calendar)
   * Meeting(Wed Oct 26th, 2022): Team gets checked and discusses the implementation of the app and plans on the next meeting on Saturday
+    * TA feedback: need more user-friendly interface (nav bar, expendable calendar)
     * Ethan:  hook up firebase to AddRecipe, ViewRecipe, MealPlan
     * Gurkirat:  implement the shopping cart
     * Hoang: Make UI nice (Style with XML all files)
