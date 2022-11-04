@@ -21,15 +21,17 @@ _"Your meal prep journey starts here"_
 ## Sprint Planning and Reviews
 * Week: Sept11-Sept17
   * The whole team first initiated.
+    * kjhiougiug
+    * hiuhpiogpuig
 * Week: Sept18-Sept24:
   * The whole team initializes the GitHub Repo after the lab section.
 * Week: Sept25-Oct1:
   * TA introduces the project and project part 2.
 * Week: Octt2-Oct8:
-  * Meeting (Wed Sept 5th, 2022):
-             * The team comes up with a name for the app (Foodegy)
-             * The team decides to use Trello as a Product Backlog and to keep track team members' tasks
-  * After meeting (Wed Sept 5th, 2022): Task for Project Part 2 (Preparation) divided for individuals equally
+  * Meeting (Wed Oct 5th, 2022):
+    * The team comes up with a name for the app (Foodegy).
+    * The team decides to use Trello as a Product Backlog and to keep track team members' tasks.
+  * After meeting (Wed Oct 5th, 2022): Task for Project Part 2 (Preparation) divided for individuals equally
     * Ethan:  make User Interface Mockups and Storyboard Sequences
     * Gurkirat:  make User Interface Mockups and Storyboard Sequences
     * Hoang: do Object-Oriented Analysis using CRC cards
@@ -37,17 +39,31 @@ _"Your meal prep journey starts here"_
     * Raphael: do Object-Oriented Analysis using CRC cards
     * Tarush: do Object-Oriented Analysis using CRC cards
 * Week: Oct9-Oct15:
-  * Meeting(Wed Sept 12th, 2022): Team starts to update the works (of preparation) onto GitHub Wiki for completion activity
+  * Meeting(Wed Oct 12th, 2022): Team starts to update the works (of preparation) onto GitHub Wiki for completion activity
   * Individual task: every member has to upload his work onto GitHub Wiki before the deadlines
   * Anyone having issues or sort of time can ask others to help (no hesitation)
 * Week: Oct16-Oct22:
+  * Meeting(Wed Oct 19th, 2022): Team starts to discuss the implementation of the app
+  * After meeting (Wed Sept 19th, 2022): Task for Project Part 3 (Preparation) divided for individuals equally 
+    * Ethan:  research about linking the data with google firestore
+    * Gurkirat:  implement the meal plan
+    * Hoang: implement the start screen
+    * Matt: implement the view list of ingredients
+    * Raphael: implement the add of recipes
+    * Tarush: implement the view list of recipes
   * Meeting(Wed Sept 19th, 2022): Team starts to discuss the implementation of the app
-  *  
 * Week: Oct23-Oct29:
-  * asfawefw
-    * lj;lihoghop
+  * Meeting(Sun Oct 23th, 2022): Team gets checked and discusses the implementation of the app
+  * Meeting(Wed Oct 26th, 2022): Team gets checked and discusses the implementation of the app and plans on the next meeting on Saturday
+    * Ethan:  hook up firebase to AddRecipe, ViewRecipe, MealPlan
+    * Gurkirat:  implement the shopping cart
+    * Hoang: Make UI nice (Style with XML all files)
+    * Matt: merge branches, add new (abstract) classes, finish up MealPlan, ViewIngredientFragment
+    * Raphael: finish AddRecipe
+    * Tarush: finish ViewRecipe, DetailedViewRecipe activity, make images show up in list
+  * Meeting(Sat Oct 29th, 2022): Team gets checked together and finishes up the last assigned tasks for the app and plans on the next meeting 
 * Week: Oct30-Nov5:
-  * asfawefw
+  * Meeting(Wed Nov 2nd, 2022): Team gets checked and discusses the implementation of the app and submission for Project Part 3 and plans on the next meeting on Thursday
     * lj;lihoghop
 
 
