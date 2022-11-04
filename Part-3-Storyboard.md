@@ -1,9 +1,10 @@
 * [Jump to: Wireframing](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#wireframing)
 # Mockups for each activity
-* [Main Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#main-activity)
-* [Ingredients Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredients-actvity)
-* [MealPlan Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#mealplan-activity)
-* [Recipe Activities](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#recipe-addrecipe-and-viewrecipe-activities)
+* Jump to:
+  * [Main Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#main-activity)
+  * [Ingredients Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredients-actvity)
+  * [MealPlan Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#mealplan-activity)
+  * [Recipe Activities](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#recipe-addrecipe-and-viewrecipe-activities)
 ## Main Activity
 ![image](https://user-images.githubusercontent.com/93965834/200016647-a942f738-cf29-4195-9a4a-c5771c4bd351.png)
 ## Ingredients Activity
