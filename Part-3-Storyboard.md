@@ -18,7 +18,7 @@
   * [Ingredient editing & viewing details](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredient-editing--viewing-details)
   * [Ingredient adding](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredient-adding)
   * [Meal Plan](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#meal-plan)
-  * [Recipe editing/deleting](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#recipe-editing--deleting)
+  * [Recipe editing/deleting](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#recipe-editingdeleting)
   * [Adding recipe and ingredients](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#adding-recipe-and-ingredients)
   * [Shopping cart](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#shopping-cart)
 ## Notes
