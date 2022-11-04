@@ -5,14 +5,24 @@
   * [Ingredients Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredients-actvity)
   * [MealPlan Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#mealplan-activity)
   * [Recipe Activities](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#recipe-addrecipe-and-viewrecipe-activities)
+  * [Shopping Cart](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#shopping-cart)
 ## Main Activity
-![image](https://user-images.githubusercontent.com/93965834/200016647-a942f738-cf29-4195-9a4a-c5771c4bd351.png)
+<img src=https://user-images.githubusercontent.com/93965834/200016647-a942f738-cf29-4195-9a4a-c5771c4bd351.png width="400">
+
 ## Ingredients Activity
-![image](https://user-images.githubusercontent.com/93965834/200017268-99644bd2-daa0-4588-b6cc-3a8fadc4589f.png)
+<img src=https://user-images.githubusercontent.com/93965834/200017268-99644bd2-daa0-4588-b6cc-3a8fadc4589f.png width="400">
+
 ## MealPlan Activity
-![image](https://user-images.githubusercontent.com/93965834/200017790-430e2cfe-a3ab-455c-9277-ed4f266ea695.png)
+<img src=https://user-images.githubusercontent.com/93965834/200017790-430e2cfe-a3ab-455c-9277-ed4f266ea695.png width="400">
+
 ## Recipe, AddRecipe, and ViewRecipe Activities
-![image](https://user-images.githubusercontent.com/93965834/200018140-9fcfdabd-19c5-4b53-a221-acdaad77db71.png)![image](https://user-images.githubusercontent.com/93965834/200018279-316f4fc7-460b-458e-9025-8f5f1c0fab7a.png)![image](https://user-images.githubusercontent.com/93965834/200019409-3661bb6e-3cba-4aaa-b831-eff6e0289f15.png)
+<img src=https://user-images.githubusercontent.com/93965834/200018140-9fcfdabd-19c5-4b53-a221-acdaad77db71.png width="400">
+<img src=https://user-images.githubusercontent.com/93965834/200018279-316f4fc7-460b-458e-9025-8f5f1c0fab7a.png width="400">
+<img src=https://user-images.githubusercontent.com/93965834/200019409-3661bb6e-3cba-4aaa-b831-eff6e0289f15.png width="400">
+
+## Shopping Cart
+<img src=https://user-images.githubusercontent.com/93965834/200073158-57e6ad09-d415-431d-9a86-9668c48595db.png width="400">
+
 # Wireframing
 * Jump to:
   * [Top](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#mockups-for-each-activity)
