@@ -72,3 +72,14 @@ _"Your meal prep journey starts here"_
     * Matt: nav bars, recycle view, test cases for MealPlan, link ShoppingList with firebase
     * Raphael: UI mockup
     * Tarush: code base & documentation
+* Week: Nov14-Nov20:
+  * Meeting(Wed Nov 16th, 2022): 
+    * TA feedback: comment on Project Part 3 halfway, address the missing pieces
+    * Group meeting: comment on TA feedback, and address task for each member on the remaining working issues
+  * Meeting(Sat Nov 3rd, 2022): Team gets together for discussion and working hour
+    * Ethan: added the remaining sorting feature by using firestore  
+    * Gurkirat:  write test cases for Intent testing
+    * Hoang: add button to resize the Calendar in MealPlan, and a clarifying title in Ingredient page
+    * Matt: make the nav bar work with fragment not activity, fix some features in shoppinglist
+    * Raphael: make all the layout consistent, and add more features for layout in Recipe
+    * Tarush: code base & documentation
