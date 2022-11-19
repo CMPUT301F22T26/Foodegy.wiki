@@ -82,4 +82,4 @@ _"Your meal prep journey starts here"_
     * Hoang: add button to resize the Calendar in MealPlan, and a clarifying title in Ingredient page
     * Matt: make the nav bar work with fragment not activity, fix some features in shoppinglist
     * Raphael: make all the layout consistent, and add more features for layout in Recipe
-    * Tarush: code base & documentation
+    * Tarush: check for valid entry in UI and remove excess attribute in AddRecipe
