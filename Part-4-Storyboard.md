@@ -7,19 +7,19 @@
   * [Recipe Activities](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#recipe-addrecipe-and-viewrecipe-activities)
   * [Shopping Cart](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#shopping-cart)
 ## Main Activity
-<img src=https://user-images.githubusercontent.com/93965834/200016647-a942f738-cf29-4195-9a4a-c5771c4bd351.png width="400">
+<img src=https://user-images.githubusercontent.com/93965834/204362095-bceca705-154f-4287-b535-b53d764b2d77.png width="400">
 
 ## Ingredients Activity
-<img src=https://user-images.githubusercontent.com/93965834/200017268-99644bd2-daa0-4588-b6cc-3a8fadc4589f.png width="400">
+<img src=https://user-images.githubusercontent.com/93965834/204362192-131b5066-05c1-43f2-b102-04982e296024.png width="400">
 
 ## MealPlan Activity
-<img src=https://user-images.githubusercontent.com/93965834/200017790-430e2cfe-a3ab-455c-9277-ed4f266ea695.png width="400">
+<img src=https://user-images.githubusercontent.com/93965834/204362275-735dbc06-ba95-4f7d-baab-04625b459244.png width="400">
 
 ## Recipe, AddRecipe, and ViewRecipe Activities
-<img src=https://user-images.githubusercontent.com/93965834/200018140-9fcfdabd-19c5-4b53-a221-acdaad77db71.png width="300"><img src=https://user-images.githubusercontent.com/93965834/200018279-316f4fc7-460b-458e-9025-8f5f1c0fab7a.png width="300"><img src=https://user-images.githubusercontent.com/93965834/200019409-3661bb6e-3cba-4aaa-b831-eff6e0289f15.png width="300">
+<img src=https://user-images.githubusercontent.com/93965834/204362971-37842347-1d96-48af-8338-2db118a07859.png width="300"><img src=https://user-images.githubusercontent.com/93965834/204363148-3422d9e8-9411-4aa1-bc8f-1c790f27886c.png width="300"><img src=https://user-images.githubusercontent.com/93965834/204363206-6b037870-e9b5-4c38-814b-1f2f24f01fa6.png width="300">
 
 ## Shopping Cart
-<img src=https://user-images.githubusercontent.com/93965834/200073158-57e6ad09-d415-431d-9a86-9668c48595db.png width="400">
+<img src=https://user-images.githubusercontent.com/93965834/204363389-a4ea20fe-9550-4243-9549-1bebc3fb7245.png width="400">\
 
 # Wireframing
 * Jump to:
@@ -34,12 +34,12 @@
 ## Notes
 * Images are large, zoom in to see more details <3
 ## Main page
-![mainpage](https://user-images.githubusercontent.com/93965834/200030447-ab73d98d-1f7c-463d-b6c7-11c6cd96f532.png)
+![Main Page](https://user-images.githubusercontent.com/93965834/204363771-b52c0a95-3733-45d4-b4e8-b43afd40b6d3.png)
 ## Ingredient editing & viewing details
-![IngredientsView](https://user-images.githubusercontent.com/93965834/200036984-ca9e8d80-a78d-4ec4-95d9-fcf525bcdcd3.png)
+![IngredientsView](https://user-images.githubusercontent.com/93965834/204364053-667e8bf4-dc82-4e3a-87f1-044048a71915.png)
 ## Ingredient adding
-![AddingIngredient](https://user-images.githubusercontent.com/93965834/200039181-e42d3109-e17d-43bf-b0b9-69ab09791cca.png)
+![AddingIngredient](https://user-images.githubusercontent.com/93965834/204365411-244dc580-c242-4a24-95c9-085bcd163156.png)
 ## Meal Plan
-![Frame 1 (1)](https://user-images.githubusercontent.com/93965834/200050138-37102a49-d5b9-487a-b509-54a21197e2ae.png)
+![Untitled (3)](https://user-images.githubusercontent.com/93965834/204365525-aa88d36f-3fa8-4eb8-b54b-044e6691d84f.png)
 ## Recipe editing/deleting
-![Frame 1](https://user-images.githubusercontent.com/93965834/200054430-10dd3242-2c85-4213-8182-87d169b888e7.png)
+![Untitled (4)](https://user-images.githubusercontent.com/93965834/204365783-17a4a37b-a475-4a69-a4b6-33d095e8085d.png)
