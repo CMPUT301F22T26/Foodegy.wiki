@@ -1,11 +1,11 @@
-* [Jump to: Wireframing](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#wireframing)
+* [Jump to: Wireframing](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#wireframing)
 # Mockups for each activity
 * Jump to:
-  * [Main Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#main-activity)
-  * [Ingredients Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredients-actvity)
-  * [MealPlan Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#mealplan-activity)
-  * [Recipe Activities](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#recipe-addrecipe-and-viewrecipe-activities)
-  * [Shopping Cart](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#shopping-cart)
+  * [Main Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#main-activity)
+  * [Ingredients Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#ingredients-actvity)
+  * [MealPlan Activity](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#mealplan-activity)
+  * [Recipe Activities](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#recipe-addrecipe-and-viewrecipe-activities)
+  * [Shopping Cart](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#shopping-cart)
 ## Main Activity
 <img src=https://user-images.githubusercontent.com/93965834/204362095-bceca705-154f-4287-b535-b53d764b2d77.png width="400">
 
@@ -23,14 +23,14 @@
 
 # Wireframing
 * Jump to:
-  * [Top](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#mockups-for-each-activity)
-  * [Main Page](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#main_page)
-  * [Ingredient editing & viewing details](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredient-editing--viewing-details)
-  * [Ingredient adding](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#ingredient-adding)
-  * [Meal Plan](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#meal-plan)
-  * [Recipe editing/deleting](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#recipe-editingdeleting)
-  * [Adding recipe and ingredients](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#adding-recipe-and-ingredients)
-  * [Shopping cart](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-3-Storyboard#shopping-cart)
+  * [Top](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#mockups-for-each-activity)
+  * [Main Page](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#main_page)
+  * [Ingredient editing & viewing details](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#ingredient-editing--viewing-details)
+  * [Ingredient adding](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#ingredient-adding)
+  * [Meal Plan](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#meal-plan)
+  * [Recipe editing/deleting](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#recipe-editingdeleting)
+  * [Adding recipe and ingredients](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#adding-recipe-and-ingredients)
+  * [Shopping cart](https://github.com/CMPUT301F22T26/Foodegy/wiki/Part-4-Storyboard#shopping-cart)
 ## Notes
 * Images are large, zoom in to see more details <3
 ## Main page
