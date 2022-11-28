@@ -43,3 +43,7 @@
 ![Untitled (3)](https://user-images.githubusercontent.com/93965834/204365525-aa88d36f-3fa8-4eb8-b54b-044e6691d84f.png)
 ## Recipe editing/deleting
 ![Untitled (4)](https://user-images.githubusercontent.com/93965834/204365783-17a4a37b-a475-4a69-a4b6-33d095e8085d.png)
+## Adding recipe and ingredients
+![Untitled (5)](https://user-images.githubusercontent.com/93965834/204366287-933d80a9-21f2-42e8-98e3-9c7bf8eff190.png)
+## Shopping Cart
+![Untitled (6)](https://user-images.githubusercontent.com/93965834/204366343-ee1c4b57-63cd-413d-8eb5-7abe877347bb.png)
